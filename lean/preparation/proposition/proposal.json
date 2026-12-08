@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "every ordered tuple",
+      "id": "inputs",
+      "lean_fragment": "∀ (n : ℕ) (hn : 1 ≤ n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The sedenion product is",
+      "id": "algebra-and-norm",
+      "lean_fragment": "SmithSedenion.Rigidity SmithSedenion.octonionMul",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the rooted, ordered full binary trees",
+      "id": "catalan-average",
+      "lean_fragment": "SmithSedenion.average mul hn xs",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is the following equivalence valid?",
+      "id": "rigidity-equivalence",
+      "lean_fragment": "SmithSedenion.AssociativeOn mul (SmithSedenion.generated mul (Set.range xs))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-28f31f3583d0fc260924cf09142043fcf6591337",
+  "reading": {
+    "en": {
+      "contribution": "This target states the full sedenion rigidity equivalence. TrureTuring’s two-factor counterexample attains norm equality and generates a nonassociative subalgebra.",
+      "credit": "Terence R. Smith, arXiv:2611.38059v1, submitted 26 November 2026. Smith posed the rigidity question in Open Problem 7.3. TrureTuring formalized the refutation in D5.S3.Algebra.SmithSedenionRigidityRefutation.result at bf60f05f80caedc58ddd28a2145dc228d46ae2b1.",
+      "motivation": "Smith asks whether the octonion Catalan norm rigidity criterion survives Cayley–Dickson doubling to the real sedenions, where the norm can fail to be multiplicative.",
+      "statement": "Does the Universal Rigidity Theorem extend to the real sedenions $\\mathbb S$? For every integer $N\\geq 1$ and every ordered tuple $x_1,\\ldots,x_N\\in\\mathbb S\\setminus\\{0\\}$, is the following equivalence valid?\n\n$$\n\\|\\mathcal A_N(x_1,\\ldots,x_N)\\|_2=\\prod_{i=1}^N\\|x_i\\|_2\n\\quad\\Longleftrightarrow\\quad\n\\bigl[\\forall\\,u,v,w\\in G_{\\mathbb R}(x_1,\\ldots,x_N),\\ (uv)w=u(vw)\\bigr].\n$$",
+      "title": "Universal Rigidity for Catalan-Averaged Products in the Real Sedenions (Smith 7.3)"
+    },
+    "zh": {
+      "contribution": "题目陈述实十六元数上的完整刚性等价式。TrureTuring 的两因子反例达到范数等式，且所生成的子代数不具结合性。",
+      "credit": "Terence R. Smith 在 2026 年 11 月 26 日提交的 arXiv:2611.38059v1 的开放问题 7.3 中提出这项刚性问题。TrureTuring 的形式化否证为 D5.S3.Algebra.SmithSedenionRigidityRefutation.result at bf60f05f80caedc58ddd28a2145dc228d46ae2b1.",
+      "motivation": "Smith 问八元数 Catalan 平均乘积的范数刚性判据能否推广到实十六元数。经过这次 Cayley–Dickson 加倍，范数可能失去乘法性。",
+      "statement": "普适刚性定理能否推广到实十六元数 $\\mathbb S$？对每个整数 $N\\geq 1$ 和每个由非零实十六元数组成的有序元组 $x_1,\\ldots,x_N\\in\\mathbb S\\setminus\\{0\\}$，以下等价式是否成立？\n\n$$\n\\|\\mathcal A_N(x_1,\\ldots,x_N)\\|_2=\\prod_{i=1}^N\\|x_i\\|_2\n\\quad\\Longleftrightarrow\\quad\n\\bigl[\\forall\\,u,v,w\\in G_{\\mathbb R}(x_1,\\ldots,x_N),\\ (uv)w=u(vw)\\bigr].\n$$",
+      "title": "实十六元数 Catalan 平均乘积的普适刚性（Smith 开放问题 7.3）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-071432-6164-SmithSedenionCatalanRigidity",
+  "review_scope": {
+    "boundary_cases": "The length-one average is the sole input and the length-two average is the ordered product.",
+    "correspondence": {
+      "conclusion": "Norm equality is equivalent to associativity of the generated real subalgebra.",
+      "correspondence": "The frozen definitions implement signed multiplication, Euclidean norm and ordered tree evaluation. The real associator vanishes with a unit argument, so the unital convention gives the same associativity condition.",
+      "definitions": "Equations (3), (4) and (6) fix the signed Fano table and the order of the doubling. Definition 2.1 fixes the uniform Catalan average.",
+      "hypotheses": "Every positive length and every ordered tuple of nonzero real sedenions.",
+      "reviewer": "site-review-_a3pOLFeFEAg6cIoJPTlUxejVZeHBWqnv8PDDVXdT6U",
+      "scope": "The target is the full rigidity equivalence asked about in the second sentence of 7.3. The questions about other tree measures and comparative rates are separate.",
+      "source_statement": "Open Problem 7.3 asks whether the Universal Rigidity Theorem fails in sixteen-dimensional sedenions. Theorem 4.2, equation (19), gives the equivalence in the octonions."
+    },
+    "dependencies": "The frozen target imports Mathlib. Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+    "domains": "Positive leaf counts and all nonzero tuples in the sixteen-dimensional real algebra.",
+    "nonvacuity": "The unit tuple gives admissible inputs at every length. Two nonzero factors witness equality with a nonzero associator.",
+    "preparer": "site-publication-28f31f3583d0fc260924cf09142043fcf6591337",
+    "reviewer": "site-review-_a3pOLFeFEAg6cIoJPTlUxejVZeHBWqnv8PDDVXdT6U",
+    "source_sha256": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574",
+    "target_digest": "0338ce70ff0e55123c29b6f542053b7085fd67301b555e6ea25054cd1996328f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Terence R. Smith"
+    ],
+    "locator": "arXiv:2611.38059v1, Open Problem 7.3, second sentence, Universal Rigidity clause. Theorem 4.2 and equation (19) give the octonion criterion being extended.",
+    "path": "README.md",
+    "prior_credit": "Terence R. Smith posed the question in arXiv:2611.38059v1 and proved the octonion criterion there as Theorem 4.2. TrureTuring records a two-factor Lean refutation of the sedenion equivalence at revision bf60f05f80caedc58ddd28a2145dc228d46ae2b1, declaration D5.S3.Algebra.SmithSedenionRigidityRefutation.result.",
+    "revision": "28f31f3583d0fc260924cf09142043fcf6591337",
+    "sha256": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574"
+  },
+  "source_digest": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574",
+  "sources": {
+    "README.md": {
+      "sha256": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-!\nSmith, arXiv:2611.38059v1, Open Problem 7.3 (sedenion rigidity clause).\nThe Catalan tree construction and coordinate norm are adapted from TrureTuring\n(Apache-2.0), revision bf60f05f80caedc58ddd28a2145dc228d46ae2b1.\n-/\n\nopen scoped BigOperators\nopen BinaryTree\n\nabbrev SmithSedenion.Octonion := Fin 8 → ℝ\nabbrev SmithSedenion.Sedenion := SmithSedenion.Octonion × SmithSedenion.Octonion\n\n/-- The seven positive oriented Fano lines in Smith's equation (4). -/\ndef SmithSedenion.fanoLines : List (Fin 8 × Fin 8 × Fin 8) :=\n  [(1, 2, 4), (2, 3, 5), (3, 4, 6), (4, 5, 7), (5, 6, 1), (6, 7, 2), (7, 1, 3)]\n\ndef SmithSedenion.positiveTriples : List (Fin 8 × Fin 8 × Fin 8) :=\n  SmithSedenion.fanoLines.flatMap fun (i, j, k) => [(i, j, k), (j, k, i), (k, i, j)]\n\n/-- The bilinear extension of Smith's basis product in equations (3) and (4). -/\nnoncomputable def SmithSedenion.octonionMul (a b : SmithSedenion.Octonion) :\n    SmithSedenion.Octonion := fun k =>\n  if k = 0 then\n    a 0 * b 0 - ∑ i : Fin 7, a i.succ * b i.succ\n  else\n    a 0 * b k + a k * b 0 +\n      (SmithSedenion.positiveTriples.map fun (i, j, l) =>\n        if l = k then a i * b j - a j * b i else 0).sum\n\ndef SmithSedenion.conjugate (a : SmithSedenion.Octonion) : SmithSedenion.Octonion :=\n  fun i => if i = 0 then a i else -a i\n\n/-- The fourth Cayley–Dickson doubling, in the order used in equation (6). -/\nnoncomputable def SmithSedenion.doubleMul\n    (octMul : SmithSedenion.Octonion → SmithSedenion.Octonion → SmithSedenion.Octonion)\n    (x y : SmithSedenion.Sedenion) : SmithSedenion.Sedenion :=\n  (octMul x.1 y.1 - octMul (SmithSedenion.conjugate y.2) x.2,\n   octMul y.2 x.1 + octMul x.2 (SmithSedenion.conjugate y.1))\n\ndef SmithSedenion.unit : SmithSedenion.Sedenion :=\n  (fun i => if i = 0 then 1 else 0, 0)\n\ndef SmithSedenion.coordinates (x : SmithSedenion.Sedenion) : Bool × Fin 8 → ℝ\n  | (true, i) => x.1 i\n  | (false, i) => x.2 i\n\nnoncomputable def SmithSedenion.euclideanNorm (x : SmithSedenion.Sedenion) : ℝ :=\n  ‖(WithLp.toLp 2 (SmithSedenion.coordinates x) : EuclideanSpace ℝ (Bool × Fin 8))‖\n\n/-- A leaf consumes one factor. At a node the left subtree takes the initial block. -/\nnoncomputable def SmithSedenion.treeProduct\n    (mul : SmithSedenion.Sedenion → SmithSedenion.Sedenion → SmithSedenion.Sedenion) :\n    (t : BinaryTree Unit) → (Fin t.numLeaves → SmithSedenion.Sedenion) → SmithSedenion.Sedenion\n  | .nil, xs => xs ⟨0, by decide⟩\n  | .node _ l r, xs =>\n    mul (SmithSedenion.treeProduct mul l (fun i => xs (Fin.castAdd r.numLeaves i)))\n        (SmithSedenion.treeProduct mul r (fun i => xs (Fin.natAdd l.numLeaves i)))\n\ntheorem SmithSedenion.mem_trees_iff_leaves {n : ℕ} (hn : 1 ≤ n) (t : BinaryTree Unit) :\n    t ∈ treesOfNumNodesEq (n - 1) ↔ t.numLeaves = n := by\n  rw [mem_treesOfNumNodesEq, numLeaves_eq_numNodes_succ]\n  omega\n\n/-- Every ordered full binary tree with `n` leaves contributes weight `1 / C_(n-1)`. -/\nnoncomputable def SmithSedenion.average\n    (mul : SmithSedenion.Sedenion → SmithSedenion.Sedenion → SmithSedenion.Sedenion)\n    {n : ℕ} (hn : 1 ≤ n) (xs : Fin n → SmithSedenion.Sedenion) : SmithSedenion.Sedenion :=\n  (catalan (n - 1) : ℝ)⁻¹ •\n    ∑ t ∈ (treesOfNumNodesEq (n - 1)).attach,\n      SmithSedenion.treeProduct mul t.val\n        (fun i => xs (Fin.cast ((SmithSedenion.mem_trees_iff_leaves hn t.val).mp t.property) i))\n\n/-- The intersection of real subspaces containing the factors and unit\nand closed under the sedenion product. -/\ndef SmithSedenion.generated\n    (mul : SmithSedenion.Sedenion → SmithSedenion.Sedenion → SmithSedenion.Sedenion)\n    (s : Set SmithSedenion.Sedenion) : Submodule ℝ SmithSedenion.Sedenion :=\n  ⨅ A : {A : Submodule ℝ SmithSedenion.Sedenion //\n    s ⊆ (A : Set SmithSedenion.Sedenion) ∧ SmithSedenion.unit ∈ A ∧\n    ∀ ⦃a b⦄, a ∈ A → b ∈ A → mul a b ∈ A}, A.val\n\ndef SmithSedenion.AssociativeOn\n    (mul : SmithSedenion.Sedenion → SmithSedenion.Sedenion → SmithSedenion.Sedenion)\n    (A : Submodule ℝ SmithSedenion.Sedenion) : Prop :=\n  ∀ ⦃a b c⦄, a ∈ A → b ∈ A → c ∈ A → mul (mul a b) c = mul a (mul b c)\n\ndef SmithSedenion.Rigidity\n    (octMul : SmithSedenion.Octonion → SmithSedenion.Octonion → SmithSedenion.Octonion) : Prop :=\n  let mul := SmithSedenion.doubleMul octMul\n  ∀ (n : ℕ) (hn : 1 ≤ n) (xs : Fin n → SmithSedenion.Sedenion), (∀ i, xs i ≠ 0) →\n    ((SmithSedenion.euclideanNorm (SmithSedenion.average mul hn xs) =\n      ∏ i, SmithSedenion.euclideanNorm (xs i)) ↔\n      SmithSedenion.AssociativeOn mul (SmithSedenion.generated mul (Set.range xs)))\n\ndef wishpool_target_prop : Prop := SmithSedenion.Rigidity SmithSedenion.octonionMul\n",
+    "state": "preparing",
+    "target_digest": "0338ce70ff0e55123c29b6f542053b7085fd67301b555e6ea25054cd1996328f"
+  },
+  "target_id": "proposition"
+}

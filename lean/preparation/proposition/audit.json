@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n = 1 the single input is the entire leaf product. Length zero falls outside the original positive length quantifier.",
+      "clause": "inputs",
+      "conclusion": "For every eligible tuple the proposition compares its Euclidean norm equality with associativity of the generated real subalgebra.",
+      "definitions": "Fin n indexes the tuple. Each sedenion consists of two independent vectors Fin 8 → ℝ.",
+      "dependencies": "Mathlib real coordinates and finite indexing.",
+      "hypotheses": "The lower bound 1 ≤ n ensures that the ordered product has a first factor. The condition (∀ i, xs i ≠ 0) excludes zero factors individually and leaves all nonzero sedenions admissible.",
+      "nonvacuity": "The tuple of units gives an input at every positive length.",
+      "quantifiers": "Every positive leaf count and every ordered tuple of that length.",
+      "scope_and_credit": "Theorem 4.2 states the positive length and nonzero conditions. Open Problem 7.3 changes the algebra.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The real unit is (e₀, 0). It acts as the identity in both orders by the sign conventions and by conjugation of e₀.",
+      "clause": "algebra-and-norm",
+      "conclusion": "The same product is used in the tree and the associator. Norm is the ordinary Euclidean norm.",
+      "definitions": "The signed cyclic extensions of the seven Fano triples give the octonion product. doubleMul applies the ordered fourth Cayley–Dickson doubling. euclideanNorm is the ℓ² norm of the two eight-coordinate blocks.",
+      "dependencies": "The frozen octonionMul, doubleMul, conjugate and Mathlib EuclideanSpace.",
+      "hypotheses": "The model uses the real doubling, with no assumption of alternativity or norm composition.",
+      "nonvacuity": "Both eight-coordinate blocks range freely over ℝ.",
+      "quantifiers": "The multiplication and norm are defined on the full sixteen-dimensional real space.",
+      "scope_and_credit": "Equations (3), (4), (6) and Open Problem 7.3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For n = 1 the sole tree returns the only factor. For n = 2 the sole tree multiplies both factors.",
+      "clause": "catalan-average",
+      "conclusion": "Every tree contributes its recursively evaluated ordered product with weight 1/C_(n−1).",
+      "definitions": "BinaryTree Unit represents ordered trees. A nil is a leaf. Fin.castAdd takes the initial block and Fin.natAdd the remaining block.",
+      "dependencies": "Mathlib BinaryTree, treesOfNumNodesEq and catalan, with mem_trees_iff_leaves proved in the frozen target.",
+      "hypotheses": "The positive leaf count gives n−1 internal nodes.",
+      "nonvacuity": "The Catalan number counts the nonempty tree finset.",
+      "quantifiers": "Every ordered full binary tree with n leaves is included for each n ≥ 1.",
+      "scope_and_credit": "Definition 2.1, equations (7) and (8).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated associator entries are allowed. The n = 2 counterexample uses the triple X, X, B.",
+      "clause": "rigidity-equivalence",
+      "conclusion": "The norm of the average equals the product of the input norms if and only if the generated real subalgebra is associative.",
+      "definitions": "generated intersects the real submodules that contain the factors and unit and are closed under the same product.",
+      "dependencies": "Frozen Rigidity and AssociativeOn. The independently compiled disproof applies D5.S3.Algebra.SmithSedenionRigidityRefutation.result at bf60f05f80caedc58ddd28a2145dc228d46ae2b1.",
+      "hypotheses": "Adding scalar multiples of the unit to a nonunital generated subalgebra leaves associativity equivalent by trilinearity and the unit laws.",
+      "nonvacuity": "The entire real sedenion space is eligible in the intersection. The two nonzero factors X and B attain norm equality.",
+      "quantifiers": "AssociativeOn tests every three elements of the generated subalgebra.",
+      "scope_and_credit": "Theorem 4.2, equation (19), supplies the criterion. Smith posed the sedenion question and TrureTuring formalized the refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "64c500595fec3124d09c400c21918f6e835ed1ab4264aa5e611fdfa98fbb7fee",
+  "repository": "lean4human/L4H-20261208-071432-6164-SmithSedenionCatalanRigidity",
+  "reviewer_operation": "site-review-_a3pOLFeFEAg6cIoJPTlUxejVZeHBWqnv8PDDVXdT6U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Smith Open Problem 7.3 asks whether the Universal Rigidity Theorem fails in the sedenions. The frozen manuscript, bilingual publication and Lean target encode the entire rigidity clause using the equivalence in Theorem 4.2 and the ordered uniform tree average in Definition 2.1. Every positive length and every ordered tuple of nonzero real factors is included. The fixed TrureTuring proof refutes the implication from norm equality to associativity by two factors, thereby refuting the universal equivalence. Smith’s tree-measure and comparative-rate questions have distinct scope.",
+  "source_digest": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574",
+  "target_id": "proposition"
+}
