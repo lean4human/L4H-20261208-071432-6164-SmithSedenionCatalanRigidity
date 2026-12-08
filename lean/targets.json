@@ -24,6 +24,30 @@
           "value": "这个等价式检验在 Cayley–Dickson 加倍使欧氏范数失去乘法性后，平均乘积保持因子范数之积这一条件能否继续刻画生成子代数的结合性。"
         }
       },
+      "review": {
+        "boundary_cases": "The length-one average is the sole input and the length-two average is the ordered product.",
+        "correspondence": {
+          "conclusion": "Norm equality is equivalent to associativity of the generated real subalgebra.",
+          "correspondence": "The frozen definitions implement signed multiplication, Euclidean norm and ordered tree evaluation. The real associator vanishes with a unit argument, so the unital convention gives the same associativity condition.",
+          "definitions": "Equations (3), (4) and (6) fix the signed Fano table and the order of the doubling. Definition 2.1 fixes the uniform Catalan average.",
+          "hypotheses": "Every positive length and every ordered tuple of nonzero real sedenions.",
+          "reviewer": "site-review-_a3pOLFeFEAg6cIoJPTlUxejVZeHBWqnv8PDDVXdT6U",
+          "scope": "The target is the full rigidity equivalence asked about in the second sentence of 7.3. The questions about other tree measures and comparative rates are separate.",
+          "source_statement": "Open Problem 7.3 asks whether the Universal Rigidity Theorem fails in sixteen-dimensional sedenions. Theorem 4.2, equation (19), gives the equivalence in the octonions."
+        },
+        "dependencies": "The frozen target imports Mathlib. Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "Positive leaf counts and all nonzero tuples in the sixteen-dimensional real algebra.",
+        "evidence": {
+          "audit_sha256": "8a6b1f512bcdd56d0d6dccba1c4b4cb4a87042eeeee395f2f3cb307d8af41216",
+          "owner_pull_request": 1,
+          "proposal_sha256": "64c500595fec3124d09c400c21918f6e835ed1ab4264aa5e611fdfa98fbb7fee"
+        },
+        "nonvacuity": "The unit tuple gives admissible inputs at every length. Two nonzero factors witness equality with a nonzero associator.",
+        "preparer": "site-publication-28f31f3583d0fc260924cf09142043fcf6591337",
+        "reviewer": "site-review-_a3pOLFeFEAg6cIoJPTlUxejVZeHBWqnv8PDDVXdT6U",
+        "source_sha256": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574",
+        "target_digest": "0338ce70ff0e55123c29b6f542053b7085fd67301b555e6ea25054cd1996328f"
+      },
       "source": {
         "authors": [
           "Terence R. Smith"
@@ -34,7 +58,7 @@
         "revision": "28f31f3583d0fc260924cf09142043fcf6591337",
         "sha256": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0338ce70ff0e55123c29b6f542053b7085fd67301b555e6ea25054cd1996328f"
     }
   }
