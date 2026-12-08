@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-071432-6164-SmithSedenionCatalanRigidity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does the Universal Rigidity Theorem extend to the real sedenions $\\mathbb S$? For every integer $N\\geq 1$ and every ordered tuple $x_1,\\ldots,x_N\\in\\mathbb S\\setminus\\{0\\}$, is the following equivalence valid?\n\n$$\n\\|\\mathcal A_N(x_1,\\ldots,x_N)\\|_2=\\prod_{i=1}^N\\|x_i\\|_2\n\\quad\\Longleftrightarrow\\quad\n\\bigl[\\forall\\,u,v,w\\in G_{\\mathbb R}(x_1,\\ldots,x_N),\\ (uv)w=u(vw)\\bigr].\n$$",
+          "title": "Universal Rigidity for Catalan-Averaged Products in the Real Sedenions (Smith 7.3)",
+          "value": "The equivalence tests whether preservation of the product of the input norms still characterizes associative generation after the Cayley–Dickson doubling where the Euclidean norm ceases to be multiplicative."
+        },
+        "zh": {
+          "statement": "普适刚性定理能否推广到实十六元数 $\\mathbb S$？对每个整数 $N\\geq 1$ 和每个由非零实十六元数组成的有序元组 $x_1,\\ldots,x_N\\in\\mathbb S\\setminus\\{0\\}$，以下等价式是否成立？\n\n$$\n\\|\\mathcal A_N(x_1,\\ldots,x_N)\\|_2=\\prod_{i=1}^N\\|x_i\\|_2\n\\quad\\Longleftrightarrow\\quad\n\\bigl[\\forall\\,u,v,w\\in G_{\\mathbb R}(x_1,\\ldots,x_N),\\ (uv)w=u(vw)\\bigr].\n$$",
+          "title": "实十六元数 Catalan 平均乘积的普适刚性（Smith 开放问题 7.3）",
+          "value": "这个等价式检验在 Cayley–Dickson 加倍使欧氏范数失去乘法性后，平均乘积保持因子范数之积这一条件能否继续刻画生成子代数的结合性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Terence R. Smith"
+        ],
+        "locator": "arXiv:2611.38059v1, Open Problem 7.3, second sentence, Universal Rigidity clause. Theorem 4.2 and equation (19) give the octonion criterion being extended.",
+        "path": "README.md",
+        "prior_credit": "Terence R. Smith posed the question in arXiv:2611.38059v1 and proved the octonion criterion there as Theorem 4.2. TrureTuring records a two-factor Lean refutation of the sedenion equivalence at revision bf60f05f80caedc58ddd28a2145dc228d46ae2b1, declaration D5.S3.Algebra.SmithSedenionRigidityRefutation.result.",
+        "revision": "28f31f3583d0fc260924cf09142043fcf6591337",
+        "sha256": "921491d75b231d67f0cae8fa787dfe68d317c3e24146819ce04c601324870574"
+      },
+      "state": "preparing",
+      "target_digest": "0338ce70ff0e55123c29b6f542053b7085fd67301b555e6ea25054cd1996328f"
+    }
+  }
 }
